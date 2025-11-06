@@ -1,0 +1,35 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 30px;
+  padding-bottom: 30px;
+  border-bottom: 2px solid #dddddd;
+}
+.navigation {
+  display: flex;
+  justify-content: space-between;
+  max-width: 518px;
+  width: 100%;
+  font-size: 1.25em;
+  font-weight: 500;
+}
+.relative {
+  position: relative;
+}
+.full_backet {
+  position: absolute;
+  width: 26px;
+  height: 26px;
+  top: 0;
+  left: 0;
+  background-color: blue;
+  color: white;
+  font-size: 0.75em;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 50%;
+}

@@ -1,0 +1,35 @@
+* {
+  font-family: 'Montserrat';
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  width: 100vw;
+  height: 100vh;
+}
+.container {
+  max-width: 1360px !important;
+  margin: 0 auto;
+  width: 100%;
+}
+h1 {
+  font-size: 4em;
+  font-weight: 700;
+  padding-right: 32px;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+}
+Link {
+  cursor: pointer;
+}
+button {
+  cursor: pointer;
+}
+.flex-column {
+  display: flex;
+  flex-direction: column;
+}
